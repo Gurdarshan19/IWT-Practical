@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website(Correct Code)</title>
+
+    <style>
+        
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#f4f4f4;
+            line-height:1.6;
+        }
+
+        header{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            background:#0055a5;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+        }
+
+        nav ul li{
+            margin:10px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            padding:8px 15px;
+        }
+
+        nav ul li a:hover{
+            background:white;
+            color:#0055a5;
+            border-radius:5px;
+        }
+
+        section{
+            padding:30px;
+            margin:20px;
+            background:white;
+            border-radius:8px;
+            box-shadow:0 0 8px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            color:#003366;
+            margin-bottom:10px;
+        }
+
+        .course-box{
+            display:flex;
+            justify-content:space-around;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .course{
+            background:#e8f0ff;
+            padding:15px;
+            width:250px;
+            margin:10px;
+            text-align:center;
+            border-radius:5px;
+        }
+
+        footer{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Explore Your Potential</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Chitkara University</h2>
+        <p>
+            Chitkara University offers quality education with modern facilities
+            and experienced faculty members.
+        </p>
+    </section>
+
+    <section id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="course-box">
+            <div class="course">
+                <h3>BCA</h3>
+                <p>Bachelor of Computer Applications</p>
+            </div>
+
+            <div class="course">
+                <h3>B.Tech</h3>
+                <p>Bachelor of Technology</p>
+            </div>
+
+            <div class="course">
+                <h3>MCA</h3>
+                <p>Master of Computer Applications</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Established in 2000, Chitkara University is committed to academic
+            excellence, innovation, and holistic student development.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: chitkara.edu.in</p>
+        <p>Phone: +91 987654321</p>
+        <p>Address: Rajpura, Punjab, India</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
