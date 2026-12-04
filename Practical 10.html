@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.section {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid orange;
+}
+
+#message {
+    color: green;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Student Portal</h1>
+
+    <nav aria-label="Main Navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#profile">Profile</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="dashboard" class="section">
+        <h2>Dashboard</h2>
+
+        <img src="Chitkara.png"
+             alt="Student using a laptop for online learning"
+             width="250">
+
+        <p>Welcome to the student portal.</p>
+
+        <button onclick="showNotification()">
+            View Notification
+        </button>
+    </section>
+
+    <section id="profile" class="section">
+        <h2>Student Profile</h2>
+
+        <p><strong>Name:</strong> Gurdarshan Kaur</p>
+        <p><strong>Roll Number:</strong> 2610990765</p>
+        <p><strong>Course:</strong> BE CSE</p>
+    </section>
+
+    <section id="courses" class="section">
+        <h2>Courses</h2>
+
+        <ul>
+            <li>Web Development</li>
+            <li>Fundamentals of CS</li>
+            <li>Computer Networks</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Feedback Form</h2>
+
+        <form onsubmit="submitForm(event)">
+
+            <label for="studentName">
+                Student Name
+            </label>
+            <input
+                type="text"
+                id="studentName"
+                name="studentName"
+                required
+                aria-required="true">
+
+            <label for="feedback">
+                Feedback
+            </label>
+            <textarea
+                id="feedback"
+                name="feedback"
+                required
+                aria-required="true">
+            </textarea>
+
+            <button type="submit">
+                Submit
+            </button>
+        </form>
+
+        <p id="message" aria-live="polite"></p>
+    </section>
+
+</main>
+
+<footer class="section">
+    <p>&copy; 2026 College Student Portal</p>
+</footer>
+
+<script>
+function showNotification() {
+    alert("No new notifications.");
+}
+
+function submitForm(event) {
+    event.preventDefault();
+
+    document.getElementById("message").textContent =
+    "Feedback submitted successfully!";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Blog</title>
+
+<style>
+
+    body {
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        background-color: whitesmoke;
+        margin: 20px;
+    }
+
+    .card {
+        max-width: 600px;
+        margin: auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 2px 8px gray;
+    }
+
+    h1 {
+        text-align: center;
+        color: rgb(113, 113, 230);
+    }
+
+    /* Pseudo-element */
+    h1::before {
+        content: "✈ ";
+    }
+
+    h1::after {
+        content: " ✈";
+    }
+
+    p::first-letter {
+        font-size: 30px;
+        font-weight: bold;
+        color: palevioletred;
+    }
+
+    button {
+        background-color: navy;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    /* Pseudo-class */
+    button:hover {
+        background-color: blue;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 10px;
+    }
+
+    /* Pseudo-class */
+    input:focus {
+        outline: 2px solid orange;
+    }
+
+    ul li:first-child {
+        color: green;
+        font-weight: bold;
+    }
+
+    /* Pseudo-element */
+    .offer::before {
+        content: "⚡ ";
+    }
+
+    .offer::after {
+        content: " ⚡";
+    }
+
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>Travel Explorer</h1>
+
+    <p>
+        Discover exciting destinations and enjoy amazing travel experiences around the world.
+    </p>
+
+    <h3 class="offer">Special Offers</h3>
+
+    <ul>
+        <li>Goa Beach Package</li>
+        <li>Manali Adventure Trip</li>
+        <li>Kerala Backwaters Tour</li>
+    </ul>
+
+    <h3>Subscribe for Updates</h3>
+
+    <input type="email" placeholder="Enter your email">
+
+    <br><br>
+
+    <button>Subscribe</button>
+
+</div>
+
+</body>
+</html>

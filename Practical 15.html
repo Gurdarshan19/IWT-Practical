@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:whitesmoke;
+        }
+
+        /* Header */
+        header{
+            background-color:seagreen;
+            color:white;
+            text-align:center;
+            padding:3vh;
+            font-size:2rem;
+        }
+
+        /* Navigation */
+        nav{
+            background-color: palegreen;
+            text-align:center;
+            padding:1em;
+        }
+
+        nav a{
+            color:brown;
+            text-decoration:none;
+            margin:0 2%;
+            font-size:1.1rem;
+        }
+
+        /* News Section */
+        .news-container{
+            width:90%;
+            margin:2em auto;
+            display:flex;
+            gap:2%;
+        }
+
+        .news-card{
+            background:white;
+            padding:1.5em;
+            border-radius:10px;
+            width:33%;
+        }
+
+        .news-card h2{
+            font-size:1.5rem;
+            margin-bottom:10px;
+        }
+
+        .news-card p{
+            font-size:1rem;
+            line-height:1.5;
+        }
+
+        /* Footer */
+        footer{
+            background:skyblue;
+            color:white;
+            text-align:center;
+            padding:2vh;
+            margin-top:20px;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px){
+            .news-container{
+                flex-wrap:wrap;
+            }
+
+            .news-card{
+                width:48%;
+                margin-bottom:15px;
+            }
+
+            header{
+                font-size:4vw;
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px){
+            .news-container{
+                flex-direction:column;
+            }
+
+            .news-card{
+                width:100%;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+            header{
+                font-size:6vw;
+            }
+        }
+        .news-card img{
+        width:100%;        /* Responsive width */
+        height:200px;      /* Defined height */
+        object-fit:cover;  /* Prevents image distortion */
+        border-radius:8px;
+        margin-bottom:10px;
+        }   
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Daily News Portal
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+   <div class="news-container">
+
+    <div class="news-card">
+        <img src="Newspaper1.jpg" alt="Breaking News">
+        <h2>Breaking News</h2>
+        <p>
+            Latest updates from around the world. Stay informed
+            with important events and daily headlines.
+        </p>
+    </div>
+
+    <div class="news-card">
+        <img src="Newspaper 2.jpg" alt="Sports News">
+        <h2>Sports News</h2>
+        <p>
+            Get live scores, match reports and updates
+            from your favourite sports.
+        </p>
+    </div>
+
+    <div class="news-card">
+        <img src="Newspaper1.jpg" alt="Tech News">
+        <h2>Tech News</h2>
+        <p>
+            Read about the newest gadgets, innovations
+            and technology trends.
+        </p>
+    </div>
+
+</div>
+
+    <footer>
+        © 2026 Daily News Portal
+    </footer>
+
+</body>
+</html>

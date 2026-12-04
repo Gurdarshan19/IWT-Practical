@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Corner</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    margin: 0;
+    text-align: center;
+}
+
+header{
+    background-color: brown;
+    color: white;
+    padding: 20px;
+
+    /* Keyframe Animation */
+    animation: slideDown 1s;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card{
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 2px 2px 10px gray;
+
+    /* Transition */
+    transition: transform 0.4s;
+}
+
+/* Transform */
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+
+    transition: transform 0.5s;
+}
+
+/* Transform */
+.card img:hover{
+    transform: scale(1.1);
+}
+
+.price{
+    color: peru;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button{
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    transition: all 0.4s;
+}
+
+button:hover{
+    background-color: chocolate;
+    transform: scale(1.1);
+}
+
+/* Floating Coffee Cup Animation */
+.cup{
+    font-size: 40px;
+    animation: float 2s infinite;
+}
+
+@keyframes float{
+    0%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+    100%{transform: translateY(0);}
+}
+
+@keyframes slideDown{
+    from{
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="cup">☕</div>
+    <h1>Coffee Corner</h1>
+    <p>Fresh Coffee, Fresh Start</p>
+</header>
+
+<div class="menu">
+
+    <div class="card">
+        <img src="Coffee1.jpg" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>Strong and rich coffee shot.</p>
+        <p class="price">₹120</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="Coffee2.jpg" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>Creamy coffee with milk foam.</p>
+        <p class="price">₹180</p>
+        <button>Order Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>

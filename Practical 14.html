@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: whitesmoke;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: darkred;
+    }
+
+    p.subtitle {
+        text-align: center;
+        color: gray;
+        margin-bottom: 30px;
+    }
+
+    /* Flexbox Container */
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /* Food Cards */
+    .food-item {
+        flex: 1 1 250px;
+        max-width: 300px;
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 2px 2px 10px lightgray;
+    }
+
+    .food-item img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .food-item h3 {
+        color: navy;
+    }
+
+    .price {
+        font-size: 20px;
+        font-weight: bold;
+        color: green;
+        margin: 10px 0;
+    }
+
+    button {
+        background-color: darkred;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: red;
+    }
+
+    /* Tablet */
+    @media (max-width: 768px) {
+        .food-item {
+            flex: 1 1 200px;
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 500px) {
+        .menu {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .food-item {
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<h1>Food Menu</h1>
+<p class="subtitle">Delicious dishes at affordable prices</p>
+
+<div class="menu">
+
+    <div class="food-item">
+        <img src="burger.jpg" alt="Cheese Burger">
+        <h3>Cheese Burger</h3>
+        <p>Juicy burger loaded with cheese and fresh vegetables.</p>
+        <p class="price">₹120</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="pizza.jpg" alt="Veg Pizza">
+        <h3>Veg Pizza</h3>
+        <p>Freshly baked pizza topped with vegetables and cheese.</p>
+        <p class="price">₹250</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="pasta.jpg" alt="White Sauce Pasta">
+        <h3>White Sauce Pasta</h3>
+        <p>Creamy white sauce pasta garnished with herbs.</p>
+        <p class="price">₹180</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-item">
+        <img src="coldcoffee.jpg" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p>Refreshing cold coffee topped with cream.</p>
+        <p class="price">₹110</p>
+        <button>Order Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
